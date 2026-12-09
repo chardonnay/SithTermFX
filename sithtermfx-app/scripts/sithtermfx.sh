@@ -112,7 +112,7 @@ case "$( uname )" in                #(
   NONSTOP* )        nonstop=true ;;
 esac
 
-MODULEPATH=$APP_HOME/lib/
+APP_LIB_DIR=$APP_HOME/lib
 
 
 # Determine the Java command to use to start the JVM.
@@ -170,7 +170,7 @@ fi
 # For Cygwin or MSYS, switch paths to Windows format before running java
 if "$cygwin" || "$msys" ; then
     APP_HOME=$( cygpath --path --mixed "$APP_HOME" )
-    MODULEPATH=$( cygpath --path --mixed "$MODULEPATH" )
+    APP_LIB_DIR=$( cygpath --path --mixed "$APP_LIB_DIR" )
 
     JAVACMD=$( cygpath --unix "$JAVACMD" )
 
@@ -209,8 +209,10 @@ DEFAULT_JVM_OPTS=""
 #     treated as '${Hostname}' itself on the command line.
 
 set -- \
-        --module-path "$MODULEPATH" \
-        -m com.sithtermfx.app/com.sithtermfx.app.SithTermFx \
+        --module-path "$APP_LIB_DIR/javafx" \
+        --add-modules javafx.controls \
+        -classpath "$APP_LIB_DIR/*" \
+        com.sithtermfx.app.SithTermFx \
         "$@"
 
 # Stop when "xargs" is not available.

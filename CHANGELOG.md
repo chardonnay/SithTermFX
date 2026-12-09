@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Updated Log4j from 2.25.2 to 2.25.6.
+- Updated JavaFX from 19.0.2.1 to 21.0.13.1.
 
 ---
 

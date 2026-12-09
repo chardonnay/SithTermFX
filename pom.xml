@@ -54,7 +54,7 @@
         <kotlin.version>1.9.22</kotlin.version>
         <annotations.version>24.0.1</annotations.version>
         <pty4j.version>0.12.25</pty4j.version>
-        <javafx.version>19.0.2.1</javafx.version>
+        <javafx.version>21.0.13.1</javafx.version>
         <javafx.plugin.version>0.0.8</javafx.plugin.version>
         <assembly.plugin.version>3.7.1</assembly.plugin.version>
         <slf4j.version>2.0.17</slf4j.version>

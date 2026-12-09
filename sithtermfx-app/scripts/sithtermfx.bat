@@ -68,11 +68,11 @@ goto fail
 :execute
 @rem Setup the command line
 
-set MODULEPATH=%APP_HOME%\lib
+set "APP_LIB_DIR=%APP_HOME%\lib"
 
 
 @rem Execute SithTermFX
-"%JAVA_EXE%" %DEFAULT_JVM_OPTS% %JAVA_OPTS% %SITH_TERM_OPTS%  --module-path "%MODULEPATH%" -m com.sithtermfx.app/com.sithtermfx.app.SithTermFx %*
+"%JAVA_EXE%" %DEFAULT_JVM_OPTS% %JAVA_OPTS% %SITH_TERM_OPTS%  --module-path "%APP_LIB_DIR%\javafx" --add-modules javafx.controls -classpath "%APP_LIB_DIR%\*" com.sithtermfx.app.SithTermFx %*
 
 :end
 @rem End local scope for the variables with windows NT shell
