@@ -33,6 +33,13 @@
                 <include>org.apache.logging.log4j:log4j-api</include>
                 <include>org.apache.logging.log4j:log4j-core</include>
                 <include>org.apache.logging.log4j:log4j-slf4j2-impl</include>
+            </includes>
+        </dependencySet>
+        <dependencySet>
+            <outputDirectory>lib/javafx</outputDirectory>
+            <useProjectArtifact>false</useProjectArtifact>
+            <useTransitiveDependencies>false</useTransitiveDependencies>
+            <includes>
                 <include>org.openjfx:javafx-controls</include>
                 <include>org.openjfx:javafx-base</include>
                 <include>org.openjfx:javafx-graphics</include>
