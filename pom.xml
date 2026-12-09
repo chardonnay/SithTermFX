@@ -60,6 +60,7 @@
         <slf4j.version>2.0.17</slf4j.version>
         <log4j.version>2.25.6</log4j.version>
         <junit.version>5.12.2</junit.version>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>17</maven.compiler.release>
         <publishing.plugin.exclusions>sithtermfx-app</publishing.plugin.exclusions>
     </properties>
