@@ -1917,6 +1917,21 @@ public class TerminalPanel implements TerminalDisplay, TerminalActionProvider {
         }
     }
 
+    /**
+     * Applies pending terminal output to the scrollbar before a caller reads its range or sets a
+     * scroll position. This also applies any pending scroll delta to the current view.
+     * Call on the JavaFX application thread. Callers may hold the terminal text buffer lock
+     * across this call and a subsequent scroll operation to keep both on the same buffer state.
+     */
+    public void refreshScrollBar() {
+        myTerminalTextBuffer.lock();
+        try {
+            updateScrolling(false);
+        } finally {
+            myTerminalTextBuffer.unlock();
+        }
+    }
+
     private void updateScrolling(boolean forceUpdate) {
         int dy = scrollDy.getAndSet(0);
         boolean historyBufferLineCountChanged = myHistoryBufferLineCountChanged.getAndSet(false);

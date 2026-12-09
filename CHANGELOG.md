@@ -5,6 +5,14 @@ All notable changes to SithTermFX are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.9] - 2026-12-09
+
+### Added
+
+- `TerminalPanel.refreshScrollBar()` lets embedders apply pending scroll updates on the JavaFX application thread before reading the scrollbar range or setting a scroll position. Prompt navigation can use the current scrollback even before the next redraw.
+
+---
+
 ## [1.2.8] - 2026-12-09
 
 ### Changed
@@ -191,6 +199,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Various emulator and key-encoder fixes for the multi-emulation architecture.
 
+[1.2.9]: https://github.com/chardonnay/SithTermFX/compare/v1.2.8...v1.2.9
 [1.2.0]: https://github.com/chardonnay/SithTermFX/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/chardonnay/SithTermFX/compare/v1.0.0...v1.1.0
 [1.0.0.0]: https://github.com/chardonnay/SithTermFX/releases/tag/v1.0.0
